@@ -93,6 +93,13 @@ export const datiProgetti = [
       "Una piattaforma web moderna e interattiva dedicata alla stampa 3D (Printforge), progettata per la condivisione e scoperta di modelli tridimensionali. Sviluppata con Next.js, React e Tailwind CSS.",
   },
   {
+    titolo: "VANLIFE",
+    anteprima: "/anteprime_progetti/anteprima_vanlife.png",
+    link: "https://vanwebiste.netlify.app/",
+    descrizione:
+      "Landing page per noleggio van da viaggio con design responsive, messaggi chiari e call to action efficaci. Ideale per promuovere esperienze on the road.",
+  },
+  {
     titolo: "E-commerce Platform",
     anteprima: "/anteprime_progetti/anteprima_progetto_ecommerce.png",
     link: "https://bejewelled-sunflower-d89ad4.netlify.app/",
