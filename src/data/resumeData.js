@@ -159,7 +159,7 @@ export const datiLingue = [
 
 export const datiInteressi = [
   "Appassionato di tecnologia e innovazione digitale, seguo costantemente le ultime tendenze nel mondo dello sviluppo web, della sicurezza informatica e dell'intelligenza artificiale.",
-  "Nel tempo libero pratico il calcio, esperienza che mi ha portato a ricoprire il ruolo di Secondo Allenatore, sviluppando capacità di team-leading e gestione del gruppo. Mi dedico inoltre alla fotografia digitale e all'esplorazione di nuovi framework e strumenti open source.",
+  "Nel tempo libero pratico il calcio e lo streetlifting, esperienza che mi ha portato a ricoprire il ruolo di Secondo Allenatore, sviluppando capacità di team-leading e gestione del gruppo. Sono anche appassionato di viaggi.",
 ];
 
 export const social = [
