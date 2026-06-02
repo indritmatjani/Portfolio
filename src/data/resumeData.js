@@ -134,11 +134,12 @@ export const flussoLavoro = [
 ];
 
 export const datiCertificazioni = [
+  "Scrimba: The Fullstack Developer Path (2026)",
+  "Udemy: Node.js - The Complete Guide (2026)",
+  "Udemy: React - The Complete Guide (2026)",
+  "Udemy: JavaScript Essentials (2025)",
   "Corso Full Stack Developer – Ebs Consulting, Padova (2021)",
   "Corso Web Designer – Mind Academy, Padova (2019–2020)",
-  "Udemy: JavaScript Essentials (2025)",
-  "Udemy: React - The Complete Guide (2026)",
-  "Udemy: Node.js - The Complete Guide (2026)",
 ];
 
 export const datiLingue = [
