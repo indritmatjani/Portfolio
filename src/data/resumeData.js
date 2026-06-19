@@ -108,26 +108,49 @@ export const datiProgetti = [
   },
 ];
 
-export const competenzeTecniche = [
+export const linguaggiFramework = [
   { icon: "🌐", label: "HTML5" },
   { icon: "🎨", label: "CSS3" },
   { icon: "⚡", label: "JavaScript" },
+  { icon: "🔷", label: "TypeScript" },
   { icon: "⚛️", label: "React" },
-  { icon: "🔺", label: "Angular" },
-  { icon: "☕", label: "Java" },
+  { icon: "▲", label: "Next.js" },
+  { icon: "🐍", label: "Python" },
   { icon: "🗄️", label: "SQL" },
+  { icon: "🐬", label: "MySQL" },
+  { icon: "☕", label: "Java" },
+  { icon: "💨", label: "Tailwind CSS" },
+  { icon: "🅱️", label: "Bootstrap" },
+  { icon: "📱", label: "Responsive Design" },
+];
+
+export const strumentiDev = [
+  { icon: "🔀", label: "Git" },
+  { icon: "🐙", label: "GitHub" },
   { icon: "🟢", label: "Node.js" },
   { icon: "📦", label: "npm" },
-  { icon: "🅱️", label: "Bootstrap" },
-  { icon: "🎯", label: "jQuery" },
-  { icon: "🐧", label: "Linux" },
-  { icon: "🪟", label: "Windows" },
-  { icon: "🍎", label: "MacOS" },
+  { icon: "⚡", label: "Vite" },
+  { icon: "🟢", label: "Supabase" },
   { icon: "✏️", label: "Figma" },
+  { icon: "🚀", label: "Netlify" },
+  { icon: "▲", label: "Vercel" },
+  { icon: "💻", label: "VS Code" },
+  { icon: "🔬", label: "Antigravity" },
   { icon: "📸", label: "Photoshop" },
   { icon: "🖼️", label: "Illustrator" },
   { icon: "🌐", label: "Dreamweaver" },
-  { icon: "💼", label: "Office 365" },
+];
+
+export const sistemiOperativi = [
+  { icon: "🐧", label: "Linux" },
+  { icon: "🪟", label: "Windows" },
+  { icon: "🍎", label: "MacOS" },
+];
+
+export const aiTools = [
+  { icon: "🤖", label: "Claude" },
+  { icon: "💬", label: "ChatGPT" },
+  { icon: "✨", label: "Gemini" },
 ];
 
 export const flussoLavoro = [
