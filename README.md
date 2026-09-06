@@ -1,16 +1,49 @@
-# React + Vite
+# 💼 Portfolio — Indrit Matjani
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Portfolio personale realizzato come single-page application con **React 19** e **Vite**.
 
-Currently, two official plugins are available:
+## ✨ Cosa contiene
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Una pagina unica con barra laterale e sezioni dedicate:
 
-## React Compiler
+- **About** — presentazione personale
+- **Skills** — competenze tecniche
+- **Experience** — esperienze lavorative
+- **Education** — formazione
+- **Progetti** — progetti realizzati
+- **Awards** — riconoscimenti
+- **Interests** — interessi
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Tutti i contenuti sono centralizzati in `src/data/resumeData.js`: per aggiornare il portfolio basta modificare quel file, senza toccare i componenti.
 
-## Expanding the ESLint configuration
+## 🛠️ Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React 19
+- Vite (dev server con HMR + build)
+- CSS
+
+## 🚀 Avvio locale
+
+```bash
+npm install
+npm run dev
+```
+
+L'app parte su `http://localhost:5173`.
+
+## 📦 Build di produzione
+
+```bash
+npm run build
+npm run preview
+```
+
+## 📂 Struttura
+
+```
+src/
+  components/   About · Skills · Experience · Education · Progetti · Awards · Interests · Sidebar
+  data/         resumeData.js — tutti i contenuti del portfolio
+  App.jsx       composizione della pagina
+  main.jsx      entry point
+```
